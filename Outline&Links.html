@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Outline & Links</title>
+    <style>
+        .box{
+            border: 5px solid red;
+            width: 350px;height: 350px;
+            margin: 50px auto;
+            -outline: 5px dotted green;
+            outline-width: 5px;
+            outline-style: dotted;
+            outline-color: green;
+            outline-offset: 10px;
+        }
+
+        a:link{
+            color: red;
+        }
+        a:visited{
+            color:purple;
+        }
+        a:hover{
+            color: orange;
+        }
+        a:active{
+            color: hsla(50, 60%, 50%, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#">View more</a>
+
+    <a href="https://www.flipkart.com/" target="_blank"> <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt=""></a>
+
+    <div class="box">
+
+    </div>
+    
+</body>
+</html>

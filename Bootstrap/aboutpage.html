@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Add Google Fonts for a cleaner look -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<style>
+    /* General Body Styles */
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-color: #1a1a1a;
+        color: #fff;
+    }
+
+    .bar-btn {
+        display: none;
+    }
+
+    /* Responsive Design */
+    @media(max-width: 767px) {
+        .bar-btn {
+            display: block;
+        }
+
+        #menu {
+            display: none;
+        }
+
+        #menu2 {
+            flex-direction: column !important;
+        }
+    }
+
+    /* Header Section */
+    header {
+        background-color: #333;
+        box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .logo {
+        width: 200px;
+    }
+
+    /* Main Section Styling */
+    .main {
+        background-image: url(images/ll2.png!w700wp);
+        height: 350px;
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .main h1 {
+        font-family: 'Open Sans', sans-serif;
+        font-weight: 700;
+        font-size: 48px;
+        color: white;
+    }
+
+    .k1 {
+        
+    }
+
+    /* Links and Button Styles */
+    .nav-link {
+        font-weight: 600;
+        color: white !important;
+        transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+        color: #f1c40f !important;
+    }
+
+    .btn-light {
+        transition: background-color 0.3s ease;
+    }
+
+    .btn-light:hover {
+        background-color: #f1c40f;
+    }
+
+    /* Footer Section */
+    .footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    /* Image Styling */
+    .img-fluid {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Feature Section */
+    .feature-item {
+        padding: 15px;
+        margin-bottom: 20px;
+        background-color: #2c3e50;
+        border-radius: 8px;
+        transition: transform 0.3s ease;
+    }
+
+    .feature-item:hover {
+        transform: translateY(-10px);
+    }
+
+    .feature-icon {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .feature-text {
+        font-size: 16px;
+    }
+
+    
+</style>
+
+<body>
+
+    <header class="py-3">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <img src="images/logoweb.png" class="logo" alt="Astream Logo">
+                <button class="btn btn-light bar-btn" data-bs-toggle="collapse" data-bs-target="#menu2">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <ul class="nav collapse show" id="menu">
+                    <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">About us</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Contact us</a></li>
+                </ul>
+            </div>
+
+            <ul class="collapse flex-column list-unstyled mt-3 bg-dark p-3 shadow-sm" id="menu2">
+                <li class="nav-item py-2"><a href="#" class="nav-link">Home</a></li>
+                <li class="nav-item py-2"><a href="#" class="nav-link">About us</a></li>
+                <li class="nav-item py-2"><a href="#" class="nav-link">Gallery</a></li>
+                <li class="nav-item py-2"><a href="#" class="nav-link">Contact us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <div class="main">
+        <h1 class="k1">About Us</h1>
+    </div>
+
+    <!-- About Content -->
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-lg-6">
+                <p>
+                    Astream is a leading provider of innovative web services, delivering cutting-edge solutions that empower
+                    businesses to succeed in the digital landscape. Our comprehensive suite of web services includes:
+                </p>
+                <ul>
+                    <li>– Web Development</li>
+                    <li>– Web Hosting</li>
+                    <li>– Web Applications</li>
+                    <li>– E-commerce Solutions</li>
+                    <li>– Digital Marketing</li>
+                </ul>
+
+                <p>
+                    Our team of experts leverages the latest technologies and industry best practices to provide:
+                </p>
+                <ul>
+                    <li>– Scalable and flexible solutions tailored to meet unique business needs</li>
+                    <li>– Enhanced user experiences through responsive design</li>
+                    <li>– Improved efficiency and productivity through automation</li>
+                    <li>– Robust security measures to protect sensitive data</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-6">
+                <img src="images/img-9-1.jpg" class="img-fluid" alt="Astream Team">
+            </div>
+        </div>
+    </div>
+
+    <!-- Feature Section -->
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="feature-item">
+                    <div class="feature-icon text-center">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <div class="feature-text text-center">
+                        <p>Our team of professionals brings a wealth of industry experience.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-item">
+                    <div class="feature-icon text-center">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="feature-text text-center">
+                        <p>Innovative solutions that drive growth and business success.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-item">
+                    <div class="feature-icon text-center">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="feature-text text-center">
+                        <p>We prioritize security and the protection of your data.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <p>&copy; 2025 Astream. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-3.7.1.min.js"></script>
+</body>
+
+</html>

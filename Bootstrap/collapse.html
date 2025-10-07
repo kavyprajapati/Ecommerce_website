@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body style="margin: 50px;">
+    <button class="btn btn-primary btn-sm" data-bs-toggle="collapse" data-bs-target="#demo">demo of collapse</button>
+
+
+    <div class="collapse" id="demo">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere accusantium, eaque quas quaerat et illum hic consequatur voluptatem non suscipit, qui, ex ipsum voluptates voluptas repellat ea temporibus perspiciatis? Maiores!
+
+    </div><br><br>
+
+   <div id="rohit">
+    <div class="card">
+        <div class="card-header">
+            <a href="#link1" data-bs-toggle="collapse">link1</a>
+
+        </div>
+        <div class="collapse" id="link1" data-bs-parent="#rohit">
+            <div class="card-body">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim reprehenderit dignissimos, pariatur exercitationem culpa voluptate illum alias error accusantium eos cumque dolor facilis labore voluptates hic molestiae animi soluta provident.
+
+            </div>
+
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-header">
+            <a href="#link2" data-bs-toggle="collapse">link2</a>
+
+        </div>
+        <div class="collapse" id="link2" data-bs-parent="#rohit">
+            <div class="card-body">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim reprehenderit dignissimos, pariatur exercitationem culpa voluptate illum alias error accusantium eos cumque dolor facilis labore voluptates hic molestiae animi soluta provident.
+
+            </div>
+
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-header">
+            <a href="#link3" data-bs-toggle="collapse">link3 </a>
+
+        </div>
+        <div class="collapse" id="link3" data-bs-parent="#rohit">
+            <div class="card-body">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim reprehenderit dignissimos, pariatur exercitationem culpa voluptate illum alias error accusantium eos cumque dolor facilis labore voluptates hic molestiae animi soluta provident.
+
+            </div>
+
+        </div>
+    </div>
+   </div>
+    
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

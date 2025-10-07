@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header{
+            background-color: brown;
+            height: 70px;
+        }
+        @media(max-width:550px){
+            .header{
+            background-color: rgb(4, 255, 92);
+            height: 70px;
+        }
+        }
+        @media(max-width:550px){
+            h1{
+                background-color: yellow;
+                font-size: 50px;
+            }
+            h2{
+                background-color: turquoise;
+                font-size: 100px;
+            }
+        }
+        @media(min-width:600px) and (max-width:700px){
+            h1{
+                background-color: springgreen;
+                font-size: 100px;
+            }
+            h2{
+                background-color: seagreen;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+    <h1>hello</h1>
+    <h2>tcpindia</h2>
+</body>
+</html>

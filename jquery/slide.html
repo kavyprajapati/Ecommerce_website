@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Fade Uisng Jquery</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-5">
+    
+    <button class="btn btn-primary" id="sup">Slide Up</button>
+    <button class="btn btn-info" id="sdown">Fade Down</button>
+    <button class="btn btn-warning" id="stgl">Slide Toggle</button>
+    
+
+    <div class="box bg-light text-dark mt-3 rounded">
+        <div class="p-3">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia quisquam eum qui a nostrum dolore, accusantium esse cumque. Aspernatur mollitia hic eligendi quibusdam numquam maxime. Consequuntur nisi, officiis autem excepturi quidem hic laborum, beatae perspiciatis nemo quibusdam dolore odio iste ea ratione aliquid nihil ullam quos? Nobis velit ipsam sunt at minus eaque, possimus ab nulla inventore iste sit ad debitis id, natus consectetur, deleniti modi officiis ullam tempore provident molestias nisi! Sit, perspiciatis fuga? Temporibus quo veniam obcaecati explicabo dicta! Fugit eum tempora molestiae quo amet consequuntur labore ducimus consectetur corrupti inventore, quaerat nihil maiores veniam aliquam vel? A!
+    </div>
+    </div>
+
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#sup").click(function(){
+                $(".box").slideUp()
+            })
+            $("#sdown").click(function(){
+                $(".box").slideDown()
+            })
+            $("#stgl").click(function(){
+                $(".box").slideToggle(2000)
+            })
+        })
+    </script>
+</body>
+</html>

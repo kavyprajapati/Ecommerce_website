@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="function.html" onsubmit="return data()">
+        <input type="text" id="Username" placeholder="Enter username"><br><br>
+        <input type="password" id="password" placeholder="Enter Password"><br><br>
+        <Button type="submit">Submit</Button>
+    </form>
+
+
+    <script>
+        function data(){
+            var usern = document.getElementById("Username").value;
+            var passw = document.getElementById("password").value;
+
+            if(usern == "" || passw == ""){
+                alert("Buth failds are requrired");
+                return false;
+            }
+            else if(passw.length < 8){
+                alert("Enter 8 number");
+                return false;
+            }
+            else{
+                return true;
+            }
+        }
+    </script>
+</body>
+</html>

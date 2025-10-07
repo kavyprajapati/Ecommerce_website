@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Get & Set Using Jquery</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-5">
+    
+    <button class="btn btn-primary" id="gettxt">Get text</button>
+    <button class="btn btn-primary" id="gethtml">Get html</button>
+    <button class="btn btn-primary" id="getval">Get Value</button>
+    <button class="btn btn-primary" id="getlink">Get Link</button>
+
+    <button class="btn btn-success" id="settxt">Set text</button>
+    <button class="btn btn-success" id="sethtml">Set HTML</button>
+    <button class="btn btn-success" id="setval">Set Value</button>
+    <button class="btn btn-success" id="setlink">Set Link</button>
+
+    <p>This is demo of <b>Bold</b> tag in <u>paragraph</u></p>
+    <input type="text" value="Adam Smith sdrgrsgv">
+    <a href="https://www.flipkart.com/">Go to Flipkart</a>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#gettxt").click(function(){
+                alert("Text :" + $("p").text())
+            })
+
+            $("#gethtml").click(function(){
+                alert("HTML :" + $("p").html())
+            })
+
+            $("#getval").click(function(){
+                alert("Value :" + $("input").val())
+            })
+
+            $("#getlink").click(function(){
+                alert("Link :" + $("a").attr("href"))
+            })
+
+            $("#settxt").click(function(){
+                $("p").text("Hello, India")
+            })
+
+            $("#sethtml").click(function(){
+                $("p").html("<u><b>Hello, India</b></u>")
+            })
+
+            $("#setval").click(function(){
+                $("input").val("Mark Chaolien")
+            })
+
+            $("#setlink").click(function(){
+                $("a").attr("href","https://www.amazon.in/")
+            })
+        })
+    </script>
+</body>
+</html>

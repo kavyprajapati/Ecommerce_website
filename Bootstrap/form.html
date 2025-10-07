@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="../CSS/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .login-box{
+            max-width: 350px;
+        }
+    </style>
+</head>
+<body class="bg-light">
+    
+    <div class="login-box mx-auto rounded-3 mt-5 p-3 bg-white shadow-lg">
+        <img src="images/tv.jpeg" width="120" class="d-block mx-auto mb-2" alt="">
+        <h3 class="text-center mb-3 text-secondary">Login here</h3>
+
+        <form class="">
+        <div class="mb-3 was-validated">
+            <label class="form-label">Email</label>
+            <div>                
+                <input type="email" class="form-control" required>  
+                <div class="invalid-feedback">Please enter Email</div> 
+                <div class="valid-feedback">Success</div>            
+            </div>            
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Username</label>
+            <div class="input-group">                
+                <input type="text" class="form-control" required>
+                <!-- <button class="btn btn-primary">Submit</button>
+                <button class="btn btn-danger">Cancel</button> -->
+                <span class="input-group-text bg-white"><i class="fa-regular fa-user"></i></span>
+            </div>            
+        </div>
+        <div class="mb-3 form-floating">            
+            <input type="text" class="form-control border-dark" placeholder="" required>
+            <label class="form-label text-secondary mb-1">Username</label>
+        </div>
+
+        <div class="form-floating mb-3">           
+            <input type="password" class="form-control border-dark" placeholder="">
+            <label class="form-label text-secondary mb-1">Password</label>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label text-secondary mb-1">Select City</label>
+            <select class="form-select">
+                <option value="">Mehsana</option>
+                <option value="">Ahmedabad</option>
+                <option value="">Kadi</option>
+                <option value="">Kherva</option>
+                <option value="">Devrasan</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <div class="form-check form-check-inline">
+                <input type="radio" name="gender" value="male" class="form-check-input">
+                <label class="form-check-label">Male</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="radio" name="gender" value="female" class="form-check-input">
+                <label class="form-check-label">Female</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="radio" name="gender" value="Other" class="form-check-input">
+                <label class="form-check-label">Other</label>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input">
+                <label class="form-check-label">English</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input">
+                <label class="form-check-label">Gujarati</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input">
+                <label class="form-check-label">Hindi</label>
+            </div>
+        </div>
+
+        <div>
+            <label class="form-label">Price</label>
+            <input type="range" class="form-range">
+        </div>
+
+        <div class="form-check form-switch">
+            <label class="form-label">Active</label>
+            <input type="checkbox" class="form-check-input">
+        </div>
+
+        <!-- <a href="#" class="float-end">Forgot password ?</a> -->
+
+
+        <button type="submit" class="btn btn-primary w-100 mt-3">Submit</button>
+    </form>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

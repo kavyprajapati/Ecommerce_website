@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of For loop</title>
+</head>
+<body>
+
+    <script>
+
+        var fruites = ['Apple','Banana','Mangoes'];
+        var student = {
+            name : "Rahul",
+            age : 25,
+            contact : 9876543210,
+        }
+
+        // for(var x of fruites){
+        //     document.write(x,"<br>")
+        // }
+
+        //document.write(fruites);
+
+
+        //document.write(student);
+
+        for(var x in student){
+            document.write(x, " : ", student[x],"<br>")
+        }
+
+    </script>
+
+</body>
+</html>

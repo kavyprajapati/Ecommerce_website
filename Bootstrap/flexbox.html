@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Flexbox</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .box{
+            border: 1px solid red;
+            height: 300px;
+        }
+        .inner{
+            border: 1px solid green;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box d-flex">
+        <div class="inner align-self-baseline">1</div>
+        <div class="inner">2</div>
+        <div class="inner">3</div>
+        <!-- <div class="inner">4</div>
+        <div class="inner">5</div>
+        <div class="inner">6</div>
+        <div class="inner">7</div>
+        <div class="inner">8</div>
+        <div class="inner flex-shrink-0">9</div>
+        <div class="inner">10</div> -->
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

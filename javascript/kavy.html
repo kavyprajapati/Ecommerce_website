@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Conditional Statement</title>
+</head>
+
+<body>
+
+    <input type="number" id="percentage">
+    <button onclick="getData()">Get Result</button>
+
+    <p id="result"></p>
+    
+    <script>
+        function getData(){
+            //var age = prompt("Enter your age");
+            //var age = document.getElementById("age").value;
+            var percentage = document.getElementById("percentage").value;
+            //alert(age);
+            if(percentage>=70 && percentage<=100){
+                // document.write("You are eligible for vote");
+                // console.log("You are eligible for vote");
+                document.getElementById("result").innerHTML = "Distriction";
+            }
+            else if(percentage>=60 && percentage<=69){
+                document.getElementById("result").innerHTML = "First Class";
+            }
+
+            else if(percentage>=50 && percentage<=59){
+                document.getElementById("result").innerHTML = "Second Class";
+            }
+
+            else if(percentage>=33 && percentage<=49){
+                document.getElementById("result").innerHTML = "Pass";
+            }
+
+            else if(percentage>=101){
+                document.getElementById("result").innerHTML = "Invalid Percentage";
+            }
+            
+            else{
+                // document.write("You are not eligible for vote")
+                // console.log("You are not eligible for vote");
+                document.getElementById("result").innerHTML = "Fail";
+            }
+        }
+    </script>
+    <!-- <input type="number" id="rohit">
+    <button onclick="getdata()">get result</button>
+
+    <p id="result"></p>
+
+    <script>
+        function getdata() {
+            var rohit = document.getElementById("rohit").value
+            if (rohit % 2 == 0) {
+                document.getElementById("result").innerHTML = "EVEN"
+            }
+            else {
+                document.getElementById("result").innerHTML = "ODD"
+            }
+        } -->
+    <!-- </script>
+    <input type="number" id = "rohit">
+    <button onclick="getdata()">get result</button>
+
+    <p id="txt"></p>
+
+    <script>
+        function getdata(){
+            var rohit = document.getElementById("rohit").value
+            if(rohit>0){
+                document.getElementById("txt").innerHTML = "positive"
+
+            }
+            else {
+                document.getElementById("txt").innerHTML = "negitive"
+            }
+        }
+    </script> -->
+
+  
+
+</body>
+
+</html>

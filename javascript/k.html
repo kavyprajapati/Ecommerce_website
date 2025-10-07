@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Switch Statement</title>
+    <style>
+        .clr{
+            -border: 1px solid red;
+            display: inline-block;
+            width: 15px;height: 15px;border-radius: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <!-- <input type="number" id="month">
+    <button onclick="getMonths()">Check Month</button>
+
+
+    <p id="result"></p>
+
+    <script>
+
+        function getMonths(){
+        var months = parseInt(document.getElementById("month").value);
+
+        var a = document.getElementById("result");
+
+        switch(months){
+            case 1:
+                a.innerHTML = "sunday";
+                break;
+
+            case 2:
+                a.innerHTML = "Monday";
+                break;
+
+            case 3:
+                a.innerHTML = "Thusday";
+                break;
+
+            case 4:
+                a.innerHTML = "April";
+                break;
+
+            case 5:
+                a.innerHTML = "May";
+                break;
+
+            case 6:
+                a.innerHTML = "June";
+                break;
+
+            default:
+                a.innerHTML = "Invalid Month Number";
+                //document.write("Invalid Month Number");                
+        }
+    }
+    </script> -->
+
+    <!-- <input type="txt" id="day">
+    <button onclick="getdays()">Check Month</button>
+
+
+    <p id="result"></p> -->
+
+    <!-- <script>
+        function getdays() {
+            var days = parseInt(document.getElementById("day").value);
+            var a = document.getElementById("result")
+            switch (days) {
+                case 1:
+                    a.innerHTML = "sunday";
+                    break
+                    case 2:
+                    a.innerHTML = "monday";
+                    break;
+                    case 3:
+                    a.innerHTML = "tuesday";
+                    break;
+                    case 4:
+                    a.innerHTML = "wensday";
+                    break;
+                    case 5:
+                    a.innerHTML = "thuresday";
+                    break;
+                    case 6:
+                    a.innerHTML = "friday";
+                    break;
+                    case 7:
+                    a.innerHTML = "saturday";
+                    break;
+            }
+        }
+    </script> -->
+
+     <input type="text" id="singal">
+    <button onclick="getsingle()">Click here</button>
+
+
+    <p id="result"></p>
+
+    <span class="clr" id="clrname"></span>
+
+    <script>
+        function getsingle() {
+            var singal = document.getElementById("singal").value;
+            // var color = document.getElementById("clrname");
+
+            alert(singal);
+
+            if(singal == "red"){
+                document.getElementById("result").innerHTML = "stop";
+                document.getElementById("clrname").style.backgroundColor = singal;
+            }
+            else if(singal == "yellow"){
+                 document.getElementById("result").innerHTML = "start  the car";
+                 document.getElementById("clrname").style.backgroundColor = singal;
+            }
+            else if (singal == "green"){
+                 document.getElementById("result").innerHTML = "go Away ";
+                 document.getElementById("clrname").style.backgroundColor = singal;
+            }
+
+            else{
+                 document.getElementById("result").innerHTML = "Invalid ";
+                 document.getElementById("clrname").style.backgroundColor = "";
+            }
+
+            
+            
+        }
+        </script>
+ 
+</html>

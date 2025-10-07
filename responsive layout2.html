@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header{
+            background-color: aqua;
+            height: 50px;
+        }
+        @media(max-width:400px){
+            .header{
+                background-color: brown;
+                height: 50px;
+            }
+        }
+
+        .main{
+            height: 300px;
+            background-color: black;
+        }
+        @media(max-width:400px){
+            .main{
+            height: 300px;
+            background-color: rgb(152, 16, 132)
+        }
+        }
+        
+        .a{
+            background-color: cadetblue;
+            height: 100%;
+            width: 50%;
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .a{
+            background-color: rgb(156, 161, 16);
+            height: 100%;
+            width: 50%;
+            float: left;
+            }
+        }
+        .b{
+            background-color: rgb(25, 16, 85);
+            height: 100%;
+            width: 50%;
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .b{
+            background-color: rgb(31, 118, 45);
+            height: 100%;
+            width: 50%;
+            float: left;
+            }
+
+        }
+
+        .footer{
+            background-color: chocolate;
+            height: 50px;
+        }
+
+        @media(max-width:400px){
+            .footer{
+                background-color: crimson;
+                height: 50px;
+            }
+        } 
+        
+        .a1{
+            background-color: aquamarine;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        .a2{
+            background-color: rgb(144, 127, 255);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        .b1{
+            background-color: rgb(150, 255, 127);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        .b2{
+            background-color: rgb(255, 127, 127);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        @media(max-width:400px){
+        .a1{
+            background-color: rgb(235, 154, 3);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        }
+
+        @media(max-width:400px){
+        .a2{
+            background-color: rgb(227, 3, 235);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        }
+        @media(max-width:400px){
+        .b1{
+            background-color: rgb(42, 3, 235);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        }
+        @media(max-width:400px){
+        .b2{
+            background-color: rgb(235, 212, 3);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+        }
+
+        .c1{
+            height: 100%;
+            width: 20%;
+            background-color: chartreuse;
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .c1{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(26, 48, 146);
+            float: left;
+            }
+        }
+
+        .c2{
+            height: 100%;
+            width: 60%;
+            background-color: rgb(55, 0, 255);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .c2{
+            height: 100%;
+            width: 60%;
+            background-color: rgb(26, 146, 36);
+            float: left;
+            }
+        }
+
+        .c3{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(221, 61, 74);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .c3{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(142, 26, 146);
+            float: left;
+            }
+        }
+
+        .d1{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(0, 204, 255);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .d1{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(118, 26, 146);
+            float: left;
+            }
+        }
+
+        .d2{
+            height: 100%;
+            width: 30%;
+            background-color: rgb(255, 123, 0);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .d2{
+            height: 100%;
+            width: 30%;
+            background-color: rgb(146, 26, 92);
+            float: left;
+            }
+        }
+
+        .d3{
+            height: 100%;
+            width: 50%;
+            background-color: rgb(221, 210, 61);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .d3{
+            height: 100%;
+            width: 50%;
+            background-color: rgb(78, 82, 77);
+            float: left;
+            }
+        }
+
+        .e1{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(179, 219, 229);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .e1{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(49, 0, 7);
+            float: left;
+            }
+        }
+
+        .e2{
+            height: 100%;
+            width: 30%;
+            background-color: rgb(168, 126, 86);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .e2{
+            height: 100%;
+            width: 30%;
+            background-color: rgb(39, 156, 44);
+            float: left;
+            }
+        }
+
+        .e3{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(228, 32, 32);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .e3{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(8, 14, 7);
+            float: left;
+            }
+        }
+
+        .e4{
+            height: 100%;
+            width: 30%;
+            background-color: rgb(31, 134, 160);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .e4{
+            height: 100%;
+            width: 30%;
+            background-color: rgb(11, 33, 224);
+            float: left;
+            }
+        }
+
+        .f1{
+            height: 50%;
+            width: 100%;
+            background-color: rgb(238, 255, 0);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .f1{
+            height: 50%;
+            width: 100%;
+            background-color: rgb(118, 26, 146);
+            float: left;
+            }
+        }
+
+        .f2{
+            height: 50%;
+            width: 100%;
+            background-color: rgb(24, 105, 88);
+            float: left;
+        }
+
+        @media(max-width:400px){
+            .f2{
+            height: 50%;
+            width: 100%;
+            background-color: rgb(24, 16, 61);
+            float: left;
+            }
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+    <div class="main">
+        <div class="a">
+            <div class="a1">
+                <div class="c1"></div>
+                <div class="c2"></div>
+                <div class="c3"></div>
+            </div>
+            <div class="a2">
+                <div class="d1"></div>
+                <div class="d2"></div>
+                <div class="d3"></div>
+            </div>
+        </div>
+        <div class="b">
+            <div class="b1">
+                <div class="e1"></div>
+                <div class="e2"></div>
+                <div class="e3"></div>
+                <div class="e4"></div>
+            </div>
+            <div class="b2">
+                <div class="f1"></div>
+                <div class="f2"></div>
+            </div>
+        </div>
+    </div>
+    <div class="footer"></div>
+</body>
+</html>

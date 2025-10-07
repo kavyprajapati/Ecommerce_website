@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<style>
+    div{
+        margin: 20px;
+        padding: 20px;
+        border: 2px solid #ddd;
+    }
+</style>
+<body>
+    <button class="btn btn-primary rounded-2" id="frst">Filter</button>
+    <div>
+        <h3>First block</h3>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aspernatur sunt exercitationem illum sequi voluptate repellendus assumenda tenetur quaerat aliquam! Libero, autem distinctio. Deleniti dignissimos nostrum in. Dolorem sequi labore molestias!
+        </p>
+    </div>
+    <div class="main">
+        <h3>Secound block</h3>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima magni magnam eos, provident sunt natus fugit excepturi nam rem animi expedita architecto similique obcaecati! Fuga ex maxime non tenetur deleniti.
+        </p>
+    </div>
+    <div>
+        <h3>Third block</h3>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolor eum odit consequuntur iusto possimus debitis ratione, iure ipsam libero voluptas vero officiis vitae nam quia repellendus. Ipsa deleniti libero suscipit!</p>
+    </div>
+
+    
+
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function(){
+            $("#frst").click(function(){
+                $("div").last().css("background-color","red")
+            })
+        })
+    </script>
+
+</body>
+</html>
+
+<!-- first
+ last
+ eq
+ not
+ filter -->

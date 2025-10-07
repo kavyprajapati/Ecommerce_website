@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About page</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+    <style>
+        .main{
+        height: 500px;
+        background-color: aqua;
+        background-image: url(images/car\ 1.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        object-fit: cover;
+      }
+        .bar-btn{
+            display: none;
+        }
+        @media(max-width:767px){
+            .bar-btn{
+                display: block;
+            }
+            #menu{
+                display: none;
+            }
+            #menu2{
+                flex-direction: column !important;
+            }
+        }
+        .header{
+          position: sticky;
+          top: 0;
+          z-index: 1;
+        }
+        .kavy{
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          display: inline-block;text-align: center;
+          
+        }
+        .rohit{
+        height: 500px;
+      }
+      .main1{
+        background-color: antiquewhite;
+      }
+      .dhyanu{
+        animation: kavy 5s infinite;
+
+      }
+      @keyframes kavy{
+        0%{
+            transform: rotate(10deg);
+        }
+        100%{
+            transform: rotate(360deg);
+        }
+      }
+      .dhyana{
+        transition: 0.5s;
+      }
+      .dhyana:hover{
+        transform: translateX(-120px);
+      }
+      marquee{
+        color: blue;
+      }
+    </style>
+<body>
+    <!-- Srart header -->
+    <header class="shadow-sm py-0 r2 header bg-white">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-center">
+            <img src="images/car lo.png" width="90" height="80px" alt="" style="object-fit: cover;">
+            <button class="btn btn-light bar-btn" data-bs-toggle="collapse" data-bs-target="#menu2">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+    
+            <ul class="nav collapse show" id="menu">
+              <li class="nav-item"><a href="websidecar.html" class="nav-link text-dark">Home</a></li>
+              <li class="nav-item"><a href="#" class="nav-link text-dark">About us</a></li>
+              <li class="nav-item"><a href="#" class="nav-link text-dark">Gallery</a></li>
+              <li class="nav-item"><a href="#" class="nav-link text-dark">Services</a></li>
+              <li class="nav-item">
+                <a href="#" class="nav-link text-dark">Contact us</a>
+              </li>
+              <li class="nav-item">
+                  <a href="#" class="btn btn-primary rounded-pill px-3 ms-3">Sign in</a>
+              </li>
+              <li>
+                <button class="btn btn-primary ms-2 rounded-5" onclick="changetheme()">D&L</button>
+              </li>
+            </ul>
+          </div>
+    
+          <ul class="collapse flex-column list-unstyled mt-3 bg-light p-3 shadow-sm" id="menu2">
+              <li class="nav-item py-2"><a href="#" class="nav-link text-dark">Home</a></li>
+              <li class="nav-item py-2"><a href="#" class="nav-link text-dark">About us</a></li>
+              <li class="nav-item py-2"><a href="#" class="nav-link text-dark">Gallery</a></li>
+              <li class="nav-item py-2"><a href="#" class="nav-link text-dark">Services</a></li>
+              <li class="nav-item py-2">
+                <a href="#" class="nav-link text-dark">Contact us</a>
+              </li>
+              <li class="nav-item">
+                  <a href="#" class="btn btn-primary rounded-pill px-3 ms-md-3">Sign in</a>
+              </li>
+            </ul>
+        </div>
+      </header>
+      <!-- End header -->
+
+      <!-- Start main -->
+       <div class="main">
+        <div class="containere d-flex justify-content-center align-items-center text-center rohit flex-column">
+            <h3 class="text-white"> Top Best Car Introduction</h3>
+            <H6 class="text-white">We are the best car cilection center in the city!</H6>
+            <h6 class="text-white">take a look at our awesome plans </h6>
+            <button class="btn btn-outline-warning">view more</button>
+        </div>
+            
+        </div>
+       </div>
+       <!-- End main -->
+        <marquee behavior="scoll" direction="right"><h3 class="mt-3 shadow-lg">Top Best cars</h3></marquee>
+        <!-- main1 -->
+         <div class="main1">
+            <div class="container d-flex">
+                <div class="row">
+                    <div class="col-md-3" style="-border: 1px solid red;">
+                        <div class="card">
+                            <img src="images/k1.avif" class="dhyanu shadow-lg" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Top mileage cars in india</h5>
+                                <p class="cart-text">Tata nexon,Hyundai creta</p>
+                                <button class="btn btn-primary btn-sm">Add Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3" style="-border: 1px solid red;">
+                        <div class="card">
+                            <img src="images/k2.avif" class="dhyanu shadow-lg" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Top SUV cars in india</h5>
+                                <p class="cart-text">Mahindra XUV 700, Mahindra scorpio</p>
+                                <button class="btn btn-primary btn-sm">Add Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3" style="-border: 1px solid red;">
+                        <div class="card">
+                            <img src="images/k3.avif" class="dhyanu shadow-lg" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Top hatchback cars in india</h5>
+                                <p class="cart-text">Short description here</p>
+                                <button class="btn btn-primary btn-sm">Add Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3" style="-border: 1px solid red;">
+                        <div class="card">
+                            <img src="images/k4.avif" class="dhyanu shadow-lg " alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Top sedan cars in india</h5>
+                                <p class="cart-text">Short description here</p>
+                                <button class="btn btn-primary btn-sm" id="kavyp">Add Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>      
+        
+        <div class="main3">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <img src="images/car11.avif" height="300px" width="400px" class="dhyana" alt="">
+                    </div>
+                    <div class="col-md-9 mt-5">
+                        <h2>MUV Cars ditail</h2>
+                        <p>The most popular muv cars in India are Maruti Ertiga (Rs. 8.84 lakh, 1462 cc), Toyota Innova Crysta (Rs. 19.99 lakh, 2393 cc), Kia Carens (Rs. 10.60 lakh, 1482 - 1497 cc) and MG Windsor EV (Rs. 14.00 lakh, 134bhp). Check our complete list of 14 MUV Cars in the price range of Rs. 6.00 Lakh - Rs. 2.63 Crore.</p>
+                        <h4>Rs. 8.84 - 13.13 Lakh </h4>
+                        <button class="btn btn-success">More information</button>
+                    </div>
+
+
+                    <div class="col-md-3">
+                        <img src="images/k11.avif" height="300px" width="400px" class="dhyana" alt="">
+                    </div>
+                    <div class="col-md-9 mt-5">
+                        <h2>Hyundai Creta</h2>
+                        <p>A well appointed exterior design, premium interior with all the features you need and potent engine options make the Hyundai Creta a dominant force in its segment. It also caters to family needs perfectly with a spacious cabin and well balanced ride and handling capabilities.</p>
+                        <h4>Rs. 11.11 - 20.50 Lakh  </h4>
+                        <button class="btn btn-success">More information</button>
+                    </div>
+
+
+
+                    <div class="col-md-3">
+                        <img src="images/k12.avif" height="300px" width="400px" class="dhyana" alt="">
+                    </div>
+                    <div class="col-md-9 mt-5">
+                        <h2>Tata Nexon</h2>
+                        <p>A futuristic exterior design, a modern interior, loaded features package and an impressive 5-star safety rating make the Tata Nexon a worthy small SUV. It’s also available with all the fuel options – diesel, petrol, CNG and electric – giving buyers more choice.</p>
+                        <h4>Rs. 8.00 - 15.60 Lakh </h4>
+                        <button class="btn btn-success">More information</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <a href="#" class="kavy btn btn-primary" id="back-top">
+            <i class="fa-solid fa-arrow-up"></i>
+          </a>
+          
+       
+          
+    
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/jquery-3.7.1.min.js"></script>
+        <script>
+          $(window).on("scroll",function(){
+                if($(this).scrollTop() > 100)
+                {
+                    $(".kavy").fadeIn()
+                }
+                else{
+                    $(".kavy").fadeOut()
+                }
+            })
+
+            var light = 1
+            function changetheme(){
+                if(light){
+                    document.body.style.backgroundColor = "black"
+                    document.body.style.color = "white"
+                    light = 0
+                }
+                else{
+                    document.body.style.backgroundColor = "white"
+                    document.body.style.color = "black"
+                    light = 1
+                }
+            }
+        </script>
+    
+</body>
+</html>

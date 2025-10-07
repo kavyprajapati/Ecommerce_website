@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Hide & Show Div</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-5">
+    
+    <button class="btn btn-primary" id="hide">Hide</button>
+    <button class="btn btn-info" id="show">Show</button>
+    <button class="btn btn-success" id="toggle">Hide/Show</button>
+
+    <div class="box bg-light text-dark p-3 mt-3 rounded">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia quisquam eum qui a nostrum dolore, accusantium esse cumque. Aspernatur mollitia hic eligendi quibusdam numquam maxime. Consequuntur nisi, officiis autem excepturi quidem hic laborum, beatae perspiciatis nemo quibusdam dolore odio iste ea ratione aliquid nihil ullam quos? Nobis velit ipsam sunt at minus eaque, possimus ab nulla inventore iste sit ad debitis id, natus consectetur, deleniti modi officiis ullam tempore provident molestias nisi! Sit, perspiciatis fuga? Temporibus quo veniam obcaecati explicabo dicta! Fugit eum tempora molestiae quo amet consequuntur labore ducimus consectetur corrupti inventore, quaerat nihil maiores veniam aliquam vel? A!
+    </div>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $("#hide").click(function(){
+                $(".box").hide()
+            })
+            $("#show").click(function(){
+                $(".box").show()
+            })
+            $("#toggle").click(function(){
+                $(".box").toggle()
+            })
+        })
+    </script>
+</body>
+</html>

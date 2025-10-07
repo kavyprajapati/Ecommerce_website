@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Check Divisible by 5</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      padding-top: 50px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin: 10px;
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  <h1>Divisible by 5 Checker</h1>
+
+  <input type="number" id="numberInput" placeholder="Enter a number">
+  <br>
+  <button onclick="checkDivisible()">Check</button>
+
+  <h2 id="result">Result: </h2>
+
+  <script>
+    function checkDivisible() {
+      const num = parseInt(document.getElementById("numberInput").value);
+      let result;
+
+      if (isNaN(num)) {
+        result = "Please enter a valid number.";
+      } else {
+        result = (num % 5 === 0) 
+          ? num + " is divisible by 5 ✅"
+          : num + " is NOT divisible by 5 ❌";
+      }
+
+      document.getElementById("result").innerText = "Result: " + result;
+    }
+  </script>
+
+</body>
+</html>

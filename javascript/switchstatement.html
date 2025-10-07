@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Switch Statement</title>
+</head>
+<body>
+
+
+    <input type="number" id="month">
+    <button onclick="getMonths()">Check Month</button>
+
+
+    <p id="result"></p>
+
+    <script>
+
+        function getMonths(){
+        var months = parseInt(document.getElementById("month").value);
+
+        var a = document.getElementById("result");
+
+        switch(months){
+            case 1:
+                a.innerHTML = "sunday";
+                break;
+
+            case 2:
+                a.innerHTML = "Monday";
+                break;
+
+            case 3:
+                a.innerHTML = "Thusday";
+                break;
+
+            case 4:
+                a.innerHTML = "April";
+                break;
+
+            case 5:
+                a.innerHTML = "May";
+                break;
+
+            case 6:
+                a.innerHTML = "June";
+                break;
+
+            default:
+                a.innerHTML = "Invalid Month Number";
+                //document.write("Invalid Month Number");                
+        }
+    }
+    </script>
+
+    <!-- <script>
+
+        function getMonths(){
+        var colors = document.getElementById("color").value;
+
+        var a = document.getElementById("result");
+
+        switch(colors){
+            case 1:
+                a.innerHTML = "Start";
+                break;
+
+            case 2:
+                a.innerHTML = "get reddy";
+                break;
+
+            case 3:
+                a.innerHTML = "stop";
+                break;
+
+            
+        }
+    }
+    </script> -->
+    
+</body>
+</html>

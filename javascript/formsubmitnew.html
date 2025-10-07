@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Form Submit</title>
+</head>
+<body>
+    
+    <form action="https://me.tcpindia.in/" onsubmit="return validFormData()">
+        <input type="text" id="username" placeholder="Enter Username"><br><br>
+        <input type="password" id="password" placeholder="Enter Password"><br><br>
+        <button>Submit</button>
+    </form>
+
+
+    <script>
+
+        function validFormData(){
+            var uname = document.getElementById("username").value;
+            var pwd = document.getElementById("password").value;
+            
+            if(uname=="" || pwd==""){
+                alert("Both Fields are required");
+                return false;
+            }
+            else if(pwd.length < 8){
+                alert("Password at least 8 char required");
+                return false;
+            }
+            else if(uname !=="admin" && pwd !=="12345678"){
+                alert("Invalid Credentials");
+                return false;
+            }
+            else{
+                return true;
+            }
+        }
+       
+
+
+    </script>
+
+</body>
+</html>

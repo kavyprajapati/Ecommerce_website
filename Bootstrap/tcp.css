@@ -1,0 +1,18 @@
+
+/* Dark Mode Custom Styles */
+body {
+  background-color: #121212; /* Dark background for body */
+  color: #ffffff; /* Light text color */
+}
+.navbar {
+  background-color: #333333; /* Dark background for the navbar */
+}
+.navbar .navbar-nav .nav-link {
+  color: #ffffff; /* Light text color for navbar links */
+}
+.navbar .navbar-nav .nav-link:hover {
+  color: #ddd; /* Slightly lighter color on hover */
+}
+.navbar-brand {
+  color: #ffffff; /* Light color for brand */
+}

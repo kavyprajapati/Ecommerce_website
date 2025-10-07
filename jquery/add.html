@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-5">
+
+
+    <div>
+        <button class="btn btn-success" id="addtxt">Add Text</button>
+        <button class="btn btn-warning" id="addlist">Add List</button>
+
+        <button class="btn btn-success" id="ptxt">Prepend Text</button>
+        <button class="btn btn-warning" id="plist">Prepend List</button>
+
+        <button class="btn btn-success" id="aftrtxt">After Text</button>
+        <button class="btn btn-warning" id="bfrtxt">Before List</button>
+    </div>
+
+    <br><br>
+    <img src="img/1-contact.jpg" width="120" alt="">
+    
+    
+    <p>
+        India is my country
+    </p>
+
+    <ol>
+        <li>List Item</li>
+        <li>List Item</li>
+        <li>List Item</li>
+    </ol>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#addtxt").click(function(){
+                $("p").append("<i>Hello,India</i>")
+            })
+
+            $("#addlist").click(function(){
+                $("ol").append("<li>Append Item</li>")
+            })
+
+            $("#ptxt").click(function(){
+                $("p").prepend("<b>Good Morning !</b>")
+            })
+
+            $("#plist").click(function(){
+                $("ol").prepend("<li>Prepend Item</li>")
+            })
+
+            $("#aftrtxt").click(function(){
+                $("img").after("After Text ")
+            })
+
+            $("#bfrtxt").click(function(){
+                $("img").before("<b>Before Text</b>")
+            })
+
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .header{
+            background-color: aqua;
+            height: 20px;
+        }
+
+        .a1{
+            background-color: aquamarine;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .a2{
+            background-color: black;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .a3{
+            background-color: brown;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .a4{
+            background-color: red;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .new{
+            background-color: green;
+            height: 60px;
+        }
+
+        .b1{
+            background-color: darkblue;
+            height: 100%;
+            width: 20%;
+            float: left;
+        }
+
+        .b2{
+            background-color: darkgoldenrod;
+            height: 100%;
+            width: 80%;
+            float: left;
+        }
+
+        .b2i{
+            background-color: darkmagenta;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .b2ii{
+            background-color: mediumvioletred;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .c1{
+            background-color: darkolivegreen;
+            height: 100%;
+            width: 50%;
+            float: left;
+        }
+
+        .c2{
+            background-color: blue;
+            height: 100%;
+            width: 50%;
+            float: left;
+        }
+
+        .d1{
+            background-color: burlywood;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .d2{
+            background-color: mediumaquamarine;
+            height: 100%;
+            width: 75%;
+            float: left;
+        }
+
+        .main{
+            background-color: blanchedalmond;
+            height: 250px;
+        }
+
+        .e1{
+            background-color: aqua;
+            height: 100%;
+            width: 75%;
+            float: left;
+        }
+
+        .e2{
+            background-color: chartreuse;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e1i{
+            background-color: rgb(0, 255, 42);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .e1ii{
+            background-color: darkorange;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .f1{
+            background-color: black;
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .f2{
+            background-color: rgb(114, 1, 54);
+            height: 100%;
+            width: 40%;
+            float: left;
+        }
+
+        .f3{
+            background-color: rgb(0, 59, 32);
+            height: 100%;
+            width: 15%;
+            float: left;
+        }
+
+        .f4{
+            background-color: rgb(54, 24, 0);
+            height: 100%;
+            width: 15%;
+            float: left;
+        }
+
+        .f1i{
+            background-color: rgb(234, 0, 255);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .f1ii{
+            background-color: rgb(60, 255, 0);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .f21{
+            background-color: rgb(111, 0, 255);
+            height: 80%;
+            width: 100%;
+            float: left;
+        }
+
+        .f2ii{
+            background-color: rgb(255, 0, 85);
+            height: 20%;
+            width: 100%;
+            float: left;
+        }
+
+        .bot{
+            background-color: rgb(133, 0, 0);
+            height: 150px;
+        }
+
+        .g1{
+            background-color: rgb(46, 0, 133);
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .g2{
+            background-color: rgba(0, 255, 21, 0.363);
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .g3{
+            background-color: rgb(191, 211, 7);
+            height: 100%;
+            width: 40%;
+            float: left;
+        }
+
+        .g1i{
+            background-color: rgb(0, 255, 255);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .g1ii{
+            background-color: rgb(255, 0, 76);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .g3i{
+            background-color: rgb(0, 39, 73);
+            height: 40%;
+            width: 100%;
+            float: left;
+        }
+
+        .g3ii{
+            background-color: blue;
+            height: 20%;
+            width: 100%;
+            float: left;
+        }
+
+        .g3iii{
+            background-color: rgb(167, 107, 154);
+            height: 40%;
+            width: 100%;
+            float: left;
+        }
+
+        .h1{
+            background-color: red;
+            height: 100%;
+            width: 50%;
+            float: left;
+        }
+
+        .h2{
+            background-color: aqua;
+            height: 100%;
+            width: 50%;
+            float: left;
+        }
+
+        .footer{
+            background-color: blueviolet;
+            height: 20px;
+        }
+
+        .aa{
+            background-color: aqua;
+            height: 25%;
+        }
+
+        .aa1{
+            background-color: rgb(0, 110, 255);
+            height: 100%;
+            width: 65%;
+            float: left;
+        }
+
+        .aa2{
+            background-image: url(/IMG/360_F_547978128_vqEEUYBr1vcAwfRAqReZXTYtyawpgLcC.jpg);
+            height: 100%;
+            width: 35%;
+            float: left;
+        }
+
+        .aai{
+            background-color: rgb(235, 10, 134);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .aaii{
+            background-color: brown;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .bb1{
+            background-color: rgb(255, 94, 0);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .bb2{
+            background-color: blueviolet;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .bbi{
+            background-color: bisque;
+            height: 100%;
+            width: 10%;
+            float: left;
+        }
+
+        .bbii{
+            background-color: cadetblue;
+            height: 100%;
+            width: 10%;
+            float: left;
+        }
+
+        .bbiii{
+            background-color: darkgreen;
+            height: 100%;
+            width: 10%;
+            float: left;
+        }
+
+        .bbiiii{
+            background-color: chocolate;
+            height: 100%;
+            width: 35%;
+            float: left;
+        }
+
+        .bbiiiii{
+            background-color: rgb(10, 67, 121);
+            height: 100%;
+            width: 35%;
+            float: left;
+        }
+
+        .cci{
+            background-color: rgb(64, 167, 64);
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .ccii{
+            background-color: antiquewhite;
+            height: 100%;
+            width: 20%;
+            float: left;
+        }
+
+        .cciii{
+            background-color: aqua;
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .cciiii{
+            background-color: rebeccapurple;
+            height: 100%;
+            width: 20%;
+            float: left;
+        }
+
+        .dd1{
+            background-color: rgb(9, 133, 138);
+            height: 100%;
+            width: 21%;
+            float: left;
+        }
+
+        .dd2{
+            background-color: rgb(0, 255, 170);
+            height: 100%;
+            width: 49%;
+            float: left;
+        }
+
+        .dd3{
+            background-color: darkgreen;
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .dd1i{
+            background-color: darkred;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .dd1ii{
+            background-color: rgb(255, 0, 76);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .dda{
+            background-color: burlywood;
+            height: 100%;
+            width: 33.33%;
+            float: left;
+        }
+
+        .ddb{
+            background-color: darkmagenta;
+            height: 100%;
+            width: 33.33%;
+            float: left;
+        }
+
+        .ddc{
+            background-color: rgb(7, 0, 112);
+            height: 100%;
+            width: 33.33%;
+            float: left;
+        }
+
+        .dd2a{
+            background-color: darkcyan;
+            height: 20%;
+            width: 100%;
+            float: left;
+        }
+
+        .dd2aa{
+            background-color: rgb(0, 81, 255);
+            height: 80%;
+            width: 100%;
+            float: left;
+        }
+
+        .ee1{
+            background-color: blueviolet;
+            height: 100%;
+            width: 33.33%;
+            float: left;
+        }
+
+        .ee2{
+            background-color: hotpink;
+            height: 100%;
+            width: 33.33%;
+            float: left;
+        }
+
+        .ee3{
+            background-color: brown;
+            height: 100%;
+            width: 33.33%;
+            float: left;
+        }
+
+        .aaa{
+            background-color: aqua;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .bbb{
+            background-color: rgb(255, 240, 241);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .ccc{
+            background-color: cornflowerblue;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .ddd{
+            background-color: rgb(141, 72, 161);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .e12{
+            background-color: rgb(255, 0, 170);
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .e13{
+            background-color: blue;
+            height: 25%;
+            width: 100%;
+            float: left;
+        }
+
+        .e13a{
+            background-color: rgba(187, 255, 0, 0.842);
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e13b{
+            background-color: brown;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e13c{
+            background-color: cornflowerblue;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e13d{
+            background-color: blueviolet;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e12a{
+            background-color: aqua;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e12b{
+            background-color: cadetblue;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e12c{
+            background-color: chartreuse;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .e12d{
+            background-color: darkblue;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .j1{
+            background-color: darkorange;
+            height: 40%;
+            width: 100%;
+            float: left;
+        }
+
+        .j2{
+            background-color: bisque;
+            height: 30%;
+            width: 100%;
+            float: left;
+        }
+
+        .j3{
+            background-color: blue;
+            height: 30%;
+            width: 100%;
+            float: left;
+        }
+
+        .j1i{
+            background-color: black;
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .j1ii{
+            background-color: chocolate;
+            height: 100%;
+            width: 40%;
+            float: left;
+        }
+
+        .j1iii{
+            background-color: indigo;
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .k1{
+            background-color: darkolivegreen;
+            height: 20%;
+            width: 100%;
+            float: left;
+        }
+
+        .k2{
+            background-color: rgb(79, 69, 146);
+            height: 45%;
+            width: 100%;
+            float: left;
+        }
+
+        .k3{
+            background-color: red;
+            height: 35%;
+            width: 100%;
+            float: left;
+        }
+
+        .k1i{
+            background-color: aquamarine;
+            height: 100%;
+            width: 30%;
+            float: left;
+        }
+
+        .k1ii{
+            background-color: brown;
+            height: 100%;
+            width: 70%;
+            float: left;
+        }
+
+        .ka1{
+            background-color: cornflowerblue;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .ka2{
+            background-color: darkgoldenrod;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .k2i{
+            background-color: blue;
+            height: 100%;
+            width: 60%;
+            float: left;
+        }
+
+        .k2ii{
+            background-color: rgb(66, 70, 110);
+            height: 100%;
+            width: 40%;
+            float: left;
+        }
+
+        .k21{
+            background-color: cadetblue;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .k22{
+            background-color: cyan;
+            height: 50%;
+            width: 100%;
+            float: left;
+        }
+
+        .k3i{
+            background-color: darkcyan;
+            height: 100%;
+            width: 75%;
+            float: left;
+        }
+
+        .k3ii{
+            background-color: darkgreen;
+            height: 100%;
+            width: 25%;
+            float: left;
+        }
+
+        .l1{
+            background-color: rgb(70, 185, 70);
+            height: 40%;
+            width: 100%;
+            float: left;
+        }
+
+        .l2{
+            background-color: aqua;
+            height: 40%;
+            width: 100%;
+            float: left;
+        }
+
+        .l3{
+            background-color: darkmagenta;
+            height: 20%;
+            width: 100%;
+            float: left;
+        }
+
+        .m1{
+            background-color: black;
+            height: 33.33%;
+            width: 100%;
+            float: left;
+        }
+
+        .m2{
+            background-color: deeppink;
+            height: 33.33%;
+            width: 100%;
+            float: left;
+        }
+
+        .m3{
+            background-color: burlywood;
+            height: 33.35%;
+            width: 100%;
+            float: left;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+        <div class="a4"></div>
+    </div>
+
+    <div class="new">
+        <div class="b1"></div>
+        <div class="b2">
+            <div class="b2i">
+                <div class="c1"></div>
+                <div class="c2"></div>
+            </div>
+            <div class="b2ii">
+                <div class="d1"></div>
+                <div class="d2"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="e1">
+            <div class="e1i"></div>
+            <div class="e1ii">
+                <div class="f1">
+                    <div class="f1i"></div>
+                    <div class="f1ii"></div>
+                </div>
+                <div class="f2">
+                    <div class="f2i"></div>
+                    <div class="f2ii"></div>
+                </div>
+                <div class="f3"></div>
+                <div class="f4"></div>
+            </div>
+        </div>
+        <div class="e2">
+            <div class="aa">
+                <div class="aa1">
+                    <div class="aai">
+                        <div class="bb1">
+                            <div class="bbi"></div>
+                            <div class="bbii"></div>
+                            <div class="bbiii"></div>
+                            <div class="bbiiii"></div>
+                            <div class="bbiiiii"></div>
+                        </div>
+                        <div class="bb2">
+                            <div class="cci"></div>
+                            <div class="ccii"></div>
+                            <div class="cciii"></div>
+                            <div class="cciiii"></div>
+                        </div>
+                    </div>
+                    <div class="aaii">
+                        <div class="dd1">
+                            <div class="dd1i">
+                                <div class="dda"></div>
+                                <div class="ddb"></div>
+                                <div class="ddc"></div>
+                            </div>
+                            <div class="dd1ii"></div>
+                        </div>
+                        <div class="dd2">
+                            <div class="dd2a"></div>
+                            <div class="dd2aa">
+                                <div class="ee1">
+                                    <div class="aaa"></div>
+                                    <div class="bbb"></div>
+                                </div>
+                                <div class="ee2"></div>
+                                <div class="ee3">
+                                    <div class="ccc"></div>
+                                    <div class="ddd"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dd3"></div>
+                    </div>
+                </div>
+                <div class="aa2"></div>
+            </div>
+            <div class="e12">
+                <div class="e12a">
+                    <div class="j1">
+                        <div class="j1i"></div>
+                        <div class="j1ii"></div>
+                        <div class="j1iii"></div>
+                    </div>
+                    <div class="j2"></div>
+                    <div class="j3"></div>
+                </div>
+                <div class="e12b">
+                    <div class="k1">
+                        <div class="k1i">
+                            <div class="ka1"></div>
+                            <div class="ka2"></div>
+                        </div>
+                        <div class="k1ii"></div>
+                    </div>
+                    <div class="k2">
+                        <div class="k2i">
+                            <div class="k21"></div>
+                            <div class="k22"></div>
+                        </div>
+                        <div class="k2ii"></div>
+                    </div>
+                    <div class="k3">
+                        <div class="k3i"></div>
+                        <div class="k3ii"></div>
+                    </div>
+                </div>
+                <div class="e12c">
+                    <div class="l1"></div>
+                    <div class="l2"></div>
+                    <div class="l3"></div>
+                </div>
+                <div class="e12d">
+                    <div class="m1"></div>
+                    <div class="m2"></div>
+                    <div class="m3"></div>
+                </div>
+            </div>
+            <div class="e13">
+                <div class="e13a"></div>
+                <div class="e13b"></div>
+                <div class="e13c"></div>
+                <div class="e13d"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bot">
+        <div class="g1">
+            <div class="g1i"></div>
+            <div class="g1ii"></div>
+        </div>
+        <div class="g2"></div>
+        <div class="g3">
+            <div class="g3i">
+                <div class="h1"></div>
+                <div class="h2"></div>
+            </div>
+            <div class="g3ii"></div>
+            <div class="g3iii"></div>
+        </div>
+    </div>
+
+    <div class="footer"></div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Array</title>
+</head>
+<body>
+
+    <script>
+         var fruites = ['Grapes','Banana','Mangoes',"cherry","Watermelon","Apple"];
+         var numbers = [111,55,79,400,132,92,71];
+
+         document.write(fruites,"<br>");
+         document.write(numbers,"<br>");
+
+
+        //  delete fruites[2];
+        //  document.write(fruites,"<br>");
+
+        // var newArr = fruites.concat(numbers);
+
+        // document.write(newArr,"<br>");
+
+        // fruites.sort();
+        // document.write(fruites,"<br>");
+
+        // numbers.sort();
+        // document.write(numbers,"<br>")
+
+
+        // numbers.reverse();
+        // document.write(numbers,"<br>")
+
+       var newData = numbers.map(function(value){
+            return value * 2;
+        })
+
+
+    //     document.write(newData,"<br>")
+        
+
+    // var newArr = numbers.filter((x)=>{
+    //     return x >= 9
+    // })
+
+    // document.write(newArr,"<br>")
+
+    // var newArr = numbers.some((y) =>{
+    //     return y>50;
+    // })
+
+    // document.write(newArr,"<br>")
+
+
+    var newArr = numbers.every((y) =>{
+        return y>50;
+    })
+
+    document.write(newArr,"<br>")
+
+        //  fruites[3] = "Watermelon";
+        
+        //  document.write(fruites,"<br>");
+
+
+        //  fruites[1] = "Grapes";
+
+        //  document.write(fruites,"<br>");
+
+        //  document.write(fruites.length,"<br>");
+
+        //  var newArr = fruites.join("-");
+
+        //  document.write(newArr,"<br>");
+
+        //  fruites.pop();
+
+        //  document.write(fruites,"<br>");
+
+        //  fruites.push("Watermelon");
+
+        //  document.write(fruites,"<br>");
+
+        //  fruites.shift();
+
+        //  document.write(fruites,"<br>");
+
+
+        //  fruites.unshift("Demo");
+
+        //  document.write(fruites,"<br>");
+    </script>
+    
+</body>
+</html>

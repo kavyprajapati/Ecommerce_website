@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Form Submit Event</title>
+</head>
+<body>
+
+    <form action="array.html" onsubmit="return validation()">
+        <input type="text" id="uname">
+        <input type="password" id="pwd">
+        <button type="submit">Submit</button>
+    </form>
+
+
+
+    <script>
+        function validation(){
+            var username = document.getElementById("uname").value;
+            var password = document.getElementById("pwd").value;
+
+            if(username == "" || password == ""){
+                alert("Please fill the form field !");
+                return false;
+            }
+            else if(password.length >= 6 && password.length <= 12){
+                alert("Password length between 6 to 12 char !");
+                return false;
+            }
+            else{
+                return true;
+            }
+
+        }
+    </script>
+
+</body>
+</html>

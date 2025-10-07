@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .main *{
+            border: 2px solid silver;
+            padding: 15px;margin: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <div class="main">
+        <p>
+            <span class="first">Span tag 1</span>
+        </p>
+
+        <p>
+            <span class="second">Span tag 2</span>
+        </p>
+
+        <h1>
+            Hello
+        </h1>
+    </div>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+
+    <script>
+         $(document).ready(function(){
+            $(".main").find("span.first").css({"border":"2px solid red","color":"red","font-size":"30px"})
+        })
+    </script>
+</body>
+</html>

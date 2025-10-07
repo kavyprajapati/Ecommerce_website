@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.css">
+    <style>
+      .main{
+        height: 500px;
+        background-color: aqua;
+        background-image: url(images/car\ img.avif);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        object-fit: cover;
+      }
+      .rohit{
+        height: 500px;
+      }
+      /* .main1{
+        height: 400px;
+        background-color: rgb(115, 134, 135);
+      } */
+      p{
+        text-align: justify;
+      }
+      .meet{
+        width: 100px;
+      }
+      .footer{
+        height: 100px;
+      }
+      .bar-btn{
+            display: none;
+        }
+
+        @media(max-width:767px){
+            .bar-btn{
+                display: block;
+            }
+            #menu{
+                display: none;
+            }
+            #menu2{
+                flex-direction: column !important;
+            }
+        }
+        .header{
+          position: sticky;
+          top: 0;
+        }
+        .kavy{
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          display: inline-block;text-align: center;
+          
+        }
+     
+      
+    </style>
+</head>
+<body>
+
+  <header class="shadow-sm py-0 r2 header bg-white">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <img src="images/car lo.png" width="90" height="80px" alt="" style="object-fit: cover;">
+        <button class="btn btn-light bar-btn" data-bs-toggle="collapse" data-bs-target="#menu2">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav collapse show" id="menu">
+          <li class="nav-item"><a href="#" class="nav-link text-dark">Home</a></li>
+          <li class="nav-item"><a href="websitecarabout.html" class="nav-link text-dark">About us</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-dark">Gallery</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-dark">Services</a></li>
+          <li class="nav-item">
+            <a href="#" class="nav-link text-dark">Contact us</a>
+          </li>
+          <li class="nav-item">
+              <a href="#" class="btn btn-primary rounded-pill px-3 ms-3">Sign in</a>
+          </li>
+        </ul>
+      </div>
+
+      <ul class="collapse flex-column list-unstyled mt-3 bg-light p-3 shadow-sm" id="menu2">
+          <li class="nav-item py-2"><a href="#" class="nav-link text-dark">Home</a></li>
+          <li class="nav-item py-2"><a href="#" class="nav-link text-dark">About us</a></li>
+          <li class="nav-item py-2"><a href="#" class="nav-link text-dark">Gallery</a></li>
+          <li class="nav-item py-2"><a href="#" class="nav-link text-dark">Services</a></li>
+          <li class="nav-item py-2">
+            <a href="#" class="nav-link text-dark">Contact us</a>
+          </li>
+          <li class="nav-item">
+              <a href="#" class="btn btn-primary rounded-pill px-3 ms-md-3">Sign in</a>
+          </li>
+        </ul>
+    </div>
+  </header>
+      <div class="main">
+        <div class="container">
+          <div class="d-flex justify-content-center align-items-center text-center rohit flex-column">
+        <h3 class="text-white"> BEST IN CAR SERVICE </h3>
+        <H6 class="text-white">We are the best car servicing center in the city!</H6>
+        <h6 class="text-white">take a look at our awesome plans </h6>
+        <button class="btn btn-outline-warning">view more</button>
+      </div>
+      </div>
+      </div>
+      <!---main--end--->
+
+
+      <!--main1 start-->
+         <div class="main1">
+          <div class="container d-flex  gap-4">
+            <div class="col-md-3 mt-5 col-sm-6">
+              <div class="row">
+                <img src="images/car 1.jpg" alt="" height="300px" style="object-fit: cover;">
+              </div>
+            </div>
+            <div class="col-md-3 mt-5 col-sm-6 ">
+              <div class="row">
+                <img src="images/car2.avif " alt="" height="300px" style="object-fit: cover;">
+              </div>
+            </div>
+
+         
+            <div class="col-md-6 col-sm-6 ">
+              <div class="column">
+                <div>
+                  <img src="images/car3.avif" alt="" height="140px" width="550px" class="mt-5 mb-3" style="object-fit: cover;">
+                </div>
+                <div>
+                  <img src="images/car4.avif" alt="" height="142px" width="550px" style="object-fit: cover;">
+                </div>
+
+              </div>
+            </div>
+          </div>
+         </div>  
+
+      <!---main1 end-->
+
+      <!--main2 start-->
+      <!-- <div class="main2">
+        <div class="container">
+          <div class="row">
+          <div class="col-md-5">
+              <img src="images/car5.avif" class="mt-5 img-fluid" alt="" height="400px" style="object-fit: cover;">
+
+            </div>
+
+          </div>
+
+          <div class="col-md-6">
+            
+              <h1 class="mt-5 ms-3 text-dark">HYUNDAI CRETA FULL REVIEW</h1>
+              <p class="mt-3 ms-3 text-white ">The HYUNDAI CRETA is a compact SUV that has gained so much popularity in Indian market since its launch.
+                
+              </p>
+              <p class="ms-3 text-white">
+                The CRETA is able to attract the wide range of people who is seeking a stylish and comfortable vehicle in their mid-budget, and that’s why HYUNDAI CRETA became a strong competitor in compact mid-size SUV’s segment.
+              </p>
+              <h1 class="ms-3">INTERIOR AND EXTERIOR</h1>
+              <p class="ms-3 text-white">
+                If we talk about the overall aesthetics oh the HYUNDAI CRETA, it is popular because of its sleek design and modern stylish appearance. The curvy design is giving the.
+              </p>
+              
+              
+            </div>
+
+          </div>
+        </div>
+      </div> -->
+      <div class="py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-5">
+              <img src="images/car5.avif" class="img-fluid" height="500px" width="500px" alt="" style="">
+            </div>
+
+            <div class="col-md-7">
+              <h4>HYUNDAI CRETA FULL REVIEW</h4>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, accusamus nesciunt natus tempora officia rerum soluta numquam praesentium corporis! Nihil expedita ipsum quaerat laborum velit ullam, mollitia dolorem dolor nesciunt quia doloribus. Illum itaque quae unde. Cumque illum atque, quasi ex provident nobis praesentium fuga, sapiente doloribus quos voluptatibus itaque eum voluptas doliam. Quaerat, tenetur sapiente neque ut quidem hic excepturi veritatis, voluptatem facere, quisquam aperiam nesciunt asperiores magni ullam totam velit ducimus! Cum, labore qui iste sed ducimus, vero amet saepe, unde pariatur alias provident.
+              </p>
+              <button class="btn btn-outline-primary ">Read more...</button>
+            </div>
+          </div>         
+        </div>
+      </div>
+         <!--main2 end-->
+         
+      <div class="footer bg-dark">
+        <div class="container d-flex gap-4  ">
+          <h6 class="text-white pt-5">SCW Washing</h6>
+          <h6 class="text-white pt-5">SCW Detaling</h6>
+          <h6 class="text-white pt-5">SCW Wrapping</h6>
+          <h6 class="text-white pt-5">SCW product</h6>
+          <h6 class="text-white pt-5">Tearm& condition</h6>
+          <h6 class="text-white pt-5">privacy policy</h6>
+        </div>
+        
+      </div>
+      <a href="#" class="kavy btn btn-primary" id="back-top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+      
+   
+      
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script>
+      $(window).on("scroll",function(){
+            if($(this).scrollTop() > 100)
+            {
+                $(".kavy").fadeIn()
+            }
+            else{
+                $(".kavy").fadeOut()
+            }
+        })
+    </script>
+
+   
+</body>
+</html>

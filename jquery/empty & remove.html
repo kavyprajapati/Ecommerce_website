@@ -1,0 +1,42 @@
+h<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of Empty & Remove</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .box{
+            border: 1px solid red;
+            width: 500px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body class="m-5">
+
+
+    <button class="btn btn-primary" id="empty">Empty</button>
+    <button class="btn btn-success" id="rmv">Remove</button>
+    <br><br>
+
+    <div class="box">
+        <h2>Title Here</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dignissimos quaerat recusandae cupiditate rem eius non tempore autem velit ea beatae nemo id commodi distinctio architecto accusamus quia, asperiores sit.</p>
+    </div>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $("#empty").click(function(){
+                $(".box").empty()
+            })
+
+            $("#rmv").click(function(){
+                $(".box").remove()
+            })
+        })
+    </script>
+</body>
+</html>

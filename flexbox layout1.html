@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/all.css">
+    <style>
+        .header{
+            height: 30px;
+            padding: 10px;
+            background-color: aqua;
+            display: flex;
+            align-items: center;
+            justify-content: space-between; 
+            position: sticky; 
+            top: 0;
+        }
+        .a1{
+           
+        }
+        ul{
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            font-size: 20px;
+            margin-bottom: 10px;
+            margin-left: 200px;
+            -justify-content: space-around;
+                       
+        }
+        .a2{
+            font-size: 30px;
+            margin-right: 20px;
+            -margin-left: 100px;
+            margin-bottom: 20px;
+        }
+        .main
+        {
+            height: 200px;
+            background-color: bisque;
+            display: flex;
+        }
+        .a3{
+            height: 80%;
+            width: 70%;
+            background-color: blue;
+            padding: 20px;
+            text-align: justify;
+        }
+        .a4{
+            height: 100%;
+            width: 30%;
+            background-image: url(IMG/nature-2ygv7ssy2k0lxlzu.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .main1{
+            height: 200px;
+            padding: 30px 100px;
+            background-color: blueviolet;
+            
+            
+        }
+        .a6,.a7,.a8{
+            margin-left: 70px;
+        }
+        .main2{
+            height: 200px;
+            background-color: cadetblue;
+            display: flex;
+        }
+        .b1{
+            height: 100%;
+            width: 20%;
+            background-color: chartreuse;
+        }
+        .b2{
+            height: 100%;
+            width: 20%;
+            background-color: rgb(247, 0, 255);
+        }
+        .b3{
+            height: 90%;
+            width: 20%;
+            -background-color: rgb(255, 0, 0);
+            background-image: url(IMG/about\ \(1\).jpg);
+            padding: 10px;
+            text-align: justify;
+        }
+        .b4{
+            height: 80%;
+            width: 40%;
+            background-color: rgb(255, 251, 0);
+            padding: 20px;
+        }
+        .c1{
+            height: 50%;
+            width: 100%;
+            background-color: yellow;
+            display: flex;
+        }
+        .c2{
+            height: 50%;
+            width: 100%;
+            background-image: url(IMG/nature-2ygv7ssy2k0lxlzu.jpg);
+        }
+        .c3{
+            height: 100%;
+            width: 33.33%;
+            background-color: aqua;
+        }
+        .c4{
+            height: 100%;
+            width: 33.33%;
+            background-color: rgb(0, 47, 255);
+        }
+        .c5{
+            height: 100%;
+            width: 33.33%;
+            background-color: rgb(167, 209, 209);
+        }
+        .e1{
+            height: 50%;
+            width: 100%;
+            background-color: burlywood;
+            display: flex;
+        }
+        .e2{
+            height: 50%;
+            width: 100%;
+            background-color: burlywood;
+            display: flex;
+        }
+        .e3{
+            height: 100%;
+            width: 50%;
+            background-color: rgb(59, 15, 30);
+        }
+        .e4{
+            height: 100%;
+            width: 50%;
+            background-color: rgb(15, 73, 0);
+        }
+        .f1{
+            height: 50%;
+            width: 100%;
+            background-color: pink;
+        }
+        .f2{
+            height: 50%;
+            width: 100%;
+            background-color: rgb(99, 36, 46);
+        }
+        .e5{
+            height: 100%;
+            width: 30%;
+            background-color: tomato;
+        }
+        .e6{
+            height: 100%;
+            width: 40%;
+            background-color: rgb(71, 243, 255);
+        }
+        .e7{
+            height: 100%;
+            width: 30%;
+            background-color: rgb(141, 71, 255);
+        }
+        .g1
+        {
+            height: 79%;
+            width: 92.5%;
+            background-color: aqua;
+            padding: 20px;
+            text-align: justify;
+        }
+        .bot{
+            height: 200px;
+            background-color: black;
+            display: flex;
+        }
+        .h1{
+            height: 100%;
+            width: 20%;
+            background-color: burlywood;
+            display: flex;
+            align-items: center;
+        }
+        .h2{
+            height: 100%;
+            width: 40%;
+            background-color: rgb(88, 50, 0);
+        }
+        .h3{
+            height: 90%;
+            width: 20%;
+            background-color: rgb(81, 255, 124);
+            padding: 10px;
+            text-align: justify;
+        }
+        .h4{
+            height: 100%;
+            width: 20%;
+            background-image: url(IMG/2-home.jpg);
+            background-size: cover;
+        }
+        .k1
+        {
+            height: 50%;
+            width: 100%;
+            background-color: cadetblue;
+            font-size: 40px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .k2
+        {
+            height: 40%;
+            width: 96.3%;
+            background-color: rgb(83, 63, 197);
+            padding: 10px;
+        }
+        .fa-brands{
+            margin-top: 30px;
+            margin-left: 30px;                       
+        }
+        .fa-solid{
+            margin-top: 30px;
+        }
+        button{
+            height: 40px;
+            width: 200px;
+            margin-left: 30px;
+            background-color: green;
+            border-radius: 20px;
+            border: none;
+            color: white;
+            transition: 0.5s;
+            
+        }
+        button:hover{
+            border: 2px solid black;
+            background-color: blue;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="IMG/03c93b (1).png" height="40px" width="70px" class="a1" alt="">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <div class="a2">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-square-instagram"></i>
+        </div>
+    </div>
+    <div class="main">
+        <div class="a3">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi similique veritatis cupiditate beatae corporis quo deleniti assumenda illum dolorum a quaerat, aliquid, sapiente voluptatum est? Libero asperiores magnam a, quam, possimus labore quia animi quisquam cum at inventore deleniti recusandae illo sapiente aut dignissimos molestiae aspernatur. Obcaecati iste consequatur ut placeat qui quod reprehenderit explicabo dicta omnis nesciunt veniam deleniti, laudantium, necessitatibus repellat ex totam ad, animi nobis officia fugiat quia? Voluptatem aperiam quasi corrupti sit delectus cumque expedita explicabo officia aut, facilis vitae ipsum placeat praesentium? Odio minima quam explicabo dicta dolorem numquam, id molestiae, omnis voluptatem aspernatur quaerat.aperiam quasi corrupti sit delectus cumque expedita explicabo officia aut, facilis vitae ipsum placeat praesentium? Odio minima quam explicabo dicta dolorem numquam, id molestiae, omnis voluptatem aspernatur quaerataperiam quasi corrupti sit delectus cumque expedita explicabo officia aut, facilis vitae ipsum placeat praesentium? Odio minima quam explicabo dicta dolorem numquam, id molestiae, omnis voluptatem aspernatur quaerat
+        </div>
+        <div class="a4"></div>
+    </div>
+    <div class="main1">
+        <img src="IMG/360_F_547978128_vqEEUYBr1vcAwfRAqReZXTYtyawpgLcC.jpg" height="200px" width="20%" class="a5" alt="">
+        <img src="IMG/about (1).jpg" height="200px" width="20%" class="a6" alt="">
+        <img src="IMG/E29vZIDLSyiotZFDKeZqSg.jfif" height="200px" width="20%" class="a7" alt="">
+        <img src="IMG/game-emblem-logo-free-png.webp" height="200px" width="20%" class="a8" alt="">
+
+    </div>
+    <div class="main2">
+        <div class="b1">
+            <div class="c1">
+                <div class="c3"></div>
+                <div class="c4"></div>
+                <div class="c5"></div>
+            </div>
+            <div class="c2">
+                <div class="d1"></div>
+                <div class="d2"></div>
+            </div>
+        </div>
+        <div class="b2">
+            <div class="e1">
+                <div class="e3">
+                    <div class="f1"></div>
+                    <div class="f2"></div>
+                </div>
+                <div class="e4"></div>
+            </div>
+            <div class="e2">
+                <div class="e5"></div>
+                <div class="e6"></div>
+                <div class="e7"></div>
+            </div>
+        </div>
+        <div class="b3">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae suscipit, ratione quidem repellendus fugit cum sequi dignissimos molestias sapiente esse porro consequuntur reprehenderit ullam explicabo odit laboriosam nobis ipsam blanditiis?dignissimos molestias sapiente esse porro consequuntur reprehenderit ullam explicabo odit laboriosam nobis ipsam blanditiis?
+        </div>
+        <div class="b4">
+            <div class="g1">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque ratione fugiat enim officia. Non, placeat quidem? Illo, sequi distinctio voluptates aliquid, rerum quae adipisci officia aliquam unde porro atque impedit blanditiis vel rem quas qui possimus quia facere cumque vitae nulla, pariatur at in? Assumenda quae dolore minima soluta exercitationem veniam ratione deserunt repellat nesciunt voluptatibus, debitis quo amet ipsam enim sequi iure necessitatibus nostrum, 
+            </div>
+        </div>
+    </div>
+
+    <div class="bot">
+        <div class="h1">
+            <button type="button">TCP INDIA</button>
+        </div>
+        <div class="h2">
+            <div class="k1">
+                <i class="fa-brands fa-square-instagram"></i>
+                <i class="fa-solid fa-guitar"></i>
+                <i class="fa-solid fa-hands-asl-interpreting"></i>
+                <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="k2">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis odit totam dolores quasi deserunt dolorem, eum velit earum veritatis saepe quo quas expedita eveniet sit architecto et magnam nemo explicabo eius cumque id recusandae iure accusamus temporibus! Rem beatae repellat molestiae tempora quos quam recusandae quod non, eaque necessitatibus similique ex . 
+            </div>
+        </div>
+        <div class="h3">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis odit totam dolores quasi deserunt dolorem, eum velit earum veritatis saepe quo quas expedita eveniet sit architecto et magnam nemo explicabo eius cumque id recusandae iure accusamus temporibus! Rem beatae repellat molestiae tempora quos quam recusandae quod non, eaque necessitatibus similique ex . 
+            
+        </div>
+        <div class="h4"></div>
+    </div>
+</body>
+</html>
